@@ -17,7 +17,7 @@ This guide summarizes the operational modules and remote command compatibility d
 
 ## 2. Remote Command Compatibility Matrix
 
-**SUNTEK MDM Cloud** automatically enables or disables command tiles based on each target device's **Client mode** (**Standalone GMS DPC (EDLA)** vs. **Legacy system-signed (AOSP)**) and global **Device type** capability profile:
+**SUNTEK MDM Cloud** automatically enables or disables command tiles across **SUNTEK Android 14–16** terminals based on each target device's **Client mode** (**Standalone GMS DPC (EDLA)** vs. **AOSP (System-Signed)**, labeled *Legacy system-signed (AOSP)* in the console) and global **Device type** capability profile:
 
 | Command | Category | Client Support | Key Parameters & Operational Guardrails |
 | :--- | :--- | :---: | :--- |
@@ -51,7 +51,7 @@ This guide summarizes the operational modules and remote command compatibility d
 - **Release Tasks:** Preflight validation filters out offline, `Pending`/`Disabled`, client-mode-incompatible, or base-version-mismatched targets; supports **Maintenance windows** (background pre-download with off-peak install), **Retry** (up to 3 per device), **Redeliver** (on `TASK_TIMEOUT`), and audited **Manual verify (Reconcile)**.
 - **Blueprints:** Long-lived desired configuration state per **Device group** with **Drift scan** (`Actual` vs. `Desired` field diffing), **Converge plan** preview, and explicit **Apply plan** execution.
 - **Rollout Pipelines:** Multi-stage upgrades (such as **Canary 10% -> Stage 2 100%**) with **Min success rate** (default `95%`), **Max failure rate** (default `5%`), settle windows, **Auto-pause on breach** circuit breakers, and optional **Manual stage approval**.
-- **Diagnostics:** On-demand **Log capture** (Logcat, System logs, Bug report) and **Screenshot** (`JPG`/`PNG`), plus dual-approved allowlisted read-only **Shell** sessions for Legacy AOSP devices (requesters cannot approve their own session).
+- **Diagnostics:** On-demand **Log capture** (Logcat, System logs, Bug report) and **Screenshot** (`JPG`/`PNG`), plus dual-approved allowlisted read-only **Shell** sessions for AOSP (System-Signed) devices (requesters cannot approve their own session).
 - **Geofencing & Anti-Theft:** Opt-in **GPS/GMS circle**, **GPS/GMS polygon**, and **IP / GeoIP fallback** policies with **Wi-Fi BSSID auto-anchor** (anti-drift for indoor stores), a **Rule simulator**, and `L0`–`L3` breach actions.
 
 ---

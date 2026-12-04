@@ -17,7 +17,7 @@
   <p>
     <a href="./LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-172A88?style=for-the-badge" alt="License"></a>
     <a href="https://github.com/SUNTEK-Official/suntek-mdm-docs/releases/tag/v4.2.0"><img src="https://img.shields.io/badge/Manual-v4.2-2563EB?style=for-the-badge" alt="Manual Version"></a>
-    <img src="https://img.shields.io/badge/OS-Android%2016%20GMS%20EDLA%20%26%20AOSP-0F766E?style=for-the-badge" alt="Supported OS">
+    <img src="https://img.shields.io/badge/OS-Android%2014--16%20GMS%20EDLA%20%26%20AOSP-0F766E?style=for-the-badge" alt="Supported OS">
     <img src="https://img.shields.io/badge/Console-5%20Languages-F39800?style=for-the-badge" alt="Console Languages">
     <a href="https://www.suntekai.com"><img src="https://img.shields.io/badge/Website-suntekai.com-18339F?style=for-the-badge" alt="Website"></a>
   </p>
@@ -33,7 +33,7 @@
 
 | Engineering Pillar | What It Delivers for Fleet Operations |
 | :--- | :--- |
-| **Dual-Mode OS Governance** | Manage **Android 16 GMS EDLA** (Android Enterprise Device Owner) terminals alongside **Legacy system-signed AOSP** units inside a single device hierarchy and console. |
+| **Dual-Mode OS Governance** | Manage the full **SUNTEK Android 14–16** commercial terminal portfolio—unifying **GMS EDLA** (Android Enterprise Device Owner) terminals alongside **AOSP (System-Signed)** units inside a single device hierarchy and console. |
 | **Verified Closed-Loop Execution** | The platform **never fabricates success**. Commands and software rollouts transition strictly through `Queued -> Dispatched -> Acknowledged -> Finished` with per-SN execution receipts and error codes. |
 | **Deployment Flexibility** | Adopt turnkey **multi-tenant Cloud SaaS** with strict organization isolation, or deploy in an **enterprise private environment** (VPC or on-premises intranet) for regulated workloads. |
 
@@ -67,7 +67,7 @@ Built for daily store operations and distributed IT teams, the web management po
 
 - **Executive Fleet Overview:** Real-time online availability, Device Owner (`% DO`) coverage, 7-day command SLA sparklines, 24-hour hardware telemetry (`Battery & temp`, `CPU & RAM`, `Signal`), and clickable **P0 / P1 risk indicators** (**Lost mode**, **Geofence breaches**, **Hardware mismatch**, **Critical battery <15%**, **Missing identifiers**) linked directly to the **Triage Workbench**.
 - **Master Device Ledger & Provenance:** Multi-token SN/IMEI/MAC/ICCID paste search, 7 smart-view tabs, transactional CSV **Bulk import** (up to 5,000 rows with client + server dry-run precheck), and factory-vs-reported hardware ID tamper checks.
-- **Zero-Touch GMS Provisioning:** Generate **OOBE QR codes**, **Signed MQTT config QR / `.mdmcfg`**, and **NTAG216 NFC NDEF** bump payloads (with an 840-byte counter) for factory-reset Android 16 EDLA terminals, plus **Offline ADB fallback** instructions for bench use.
+- **Zero-Touch GMS Provisioning:** Generate **OOBE QR codes**, **Signed MQTT config QR / `.mdmcfg`**, and **NTAG216 NFC NDEF** bump payloads (with an 840-byte counter) for factory-reset Android 14–16 GMS EDLA terminals, plus **Offline ADB fallback** instructions for bench use.
 
 <p align="center">
   <img src="./assets/console-device-cockpit.png" alt="Device Details Cockpit showing live telemetry curves and Security Compliance scorecard" width="96%">
@@ -102,7 +102,7 @@ Built for daily store operations and distributed IT teams, the web management po
 ### 5. Remote Diagnostics Without Site Visits
 
 - **On-Demand Troubleshooting:** Capture **Logcat / System logs / Bug reports** (previewing the first 256 KB directly in the **Log inspector** drawer) and remote **JPG / PNG screenshots** without dispatching store technicians.
-- **Two-Person Shell Ceremony:** High-risk allowlisted read-only **Shell** diagnostics (Legacy AOSP) require **dual approval**—requesters cannot self-approve, ensuring a second authorized administrator reviews the command payload before dispatch.
+- **Two-Person Shell Ceremony:** High-risk allowlisted read-only **Shell** diagnostics (AOSP System-Signed) require **dual approval**—requesters cannot self-approve, ensuring a second authorized administrator reviews the command payload before dispatch.
 
 ### 6. Multi-Tenant Isolation, RBAC/MFA & GDPR Compliance
 
@@ -111,16 +111,20 @@ Built for daily store operations and distributed IT teams, the web management po
 
 ---
 
-## Supported Commercial Hardware Ecosystem
+## Supported Hardware Ecosystem
 
-| Model / Category | Form Factor & Primary Role | Client Architecture |
+**SUNTEK MDM Cloud** supports the **entire SUNTEK Android 14–16 commercial terminal portfolio**—unifying **GMS EDLA (Android Enterprise Device Owner)** and **AOSP (System-Signed)** deployments inside a single fleet console.
+
+| Product Line | Form Factor & Typical Scenarios | Supported OS & Client Modes |
 | :--- | :--- | :--- |
-| **SM6** | Handheld smart mobile POS & field service terminal (GNSS GPS + Wi-Fi) | Android 16 GMS DPC (EDLA) / Legacy AOSP |
-| **SC5** | Smart desktop checkout & counter POS terminal | Android 16 GMS DPC (EDLA) / Legacy AOSP |
-| **SK6** | Countertop self-service checkout & ordering kiosk | Android 16 GMS DPC (EDLA) / Legacy AOSP |
-| **SK7** | Floor-standing smart self-service kiosk terminal | Android 16 GMS DPC (EDLA) / Legacy AOSP |
-| **FA10** | Access control & attendance terminal | Legacy system-signed (AOSP) |
-| **Configurable Categories** | **KDS** (Kitchen Display System), **AI Box**, **Ticket Validator**, **Access Control Terminal** | Capability-driven per global device type |
+| **Mobile & Handheld POS** | Smart handheld POS & field-service terminals (with GNSS GPS & Wi-Fi) | **Android 14–16** &middot; GMS EDLA (Device Owner) / AOSP (System-Signed) |
+| **Desktop & Countertop POS** | Smart desktop checkout, dual-screen counter POS & commercial tablets | **Android 14–16** &middot; GMS EDLA (Device Owner) / AOSP (System-Signed) |
+| **Self-Service Kiosks** | Countertop & floor-standing self-service ordering and checkout kiosks | **Android 14–16** &middot; GMS EDLA (Device Owner) / AOSP (System-Signed) |
+| **Biometric, Access & Attendance** | Facial recognition, access control & enterprise attendance terminals | **Android 14–16** &middot; AOSP (System-Signed) |
+| **Specialized Commercial & Edge Devices** | **KDS** (Kitchen Display Systems), **AI Box**, **Ticket Validators** & custom OEM Android terminals | **Android 14–16** &middot; Capability-Driven Device Profiles |
+
+> [!TIP]
+> **One Console for Mixed Fleets:** Deployments combining Android 14, 15, and 16 terminals across GMS EDLA and AOSP architectures can be managed together by store or region. The console automatically adapts available commands and policies (such as OOBE QR/NFC provisioning, Lost Mode, and POS hardening & FRP) to each terminal's verified capability profile.
 
 ---
 

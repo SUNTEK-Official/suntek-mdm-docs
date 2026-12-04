@@ -6,9 +6,9 @@ This guide summarizes terminal enrollment workflows, customer account governance
 
 ## 1. Dual-Mode Device Enrollment
 
-**SUNTEK MDM Cloud** manages both **Android 16 GMS EDLA** terminals (via Device Owner provisioning) and **Legacy system-signed AOSP** terminals within the same organization and device-group hierarchy.
+**SUNTEK MDM Cloud** manages the full **SUNTEK Android 14–16** commercial terminal portfolio—both **GMS EDLA** terminals (via Device Owner provisioning) and **AOSP (System-Signed)** terminals (labeled *Legacy system-signed (AOSP)* in the console)—within the same organization and device-group hierarchy.
 
-### GMS Device Provisioning (Factory-Reset Android 16 EDLA)
+### GMS Device Provisioning (Factory-Reset Android 14–16 EDLA)
 
 Open **Devices -> More -> GMS provisioning** to generate Device Owner (DO) payloads bound to a **Target device group** and an **Active** official **DPC release**:
 
@@ -54,7 +54,7 @@ Customer organizations operate with three permission-backed roles managed under 
 ## 4. Pre-Operation Safety Checklist
 
 1. Verify target **Device group** boundaries before dispatching bulk commands, batch configs, releases, blueprints, or pipelines.
-2. Confirm hardware model (`SM6`, `SC5`, `SK6`, `SK7`, `FA10`, `KDS`) and **Client mode** (`GMS DPC (DO)` vs. `Legacy AOSP`) compatibility.
+2. Confirm target **Device type** and **Client mode** (`GMS DPC (DO)` vs. `AOSP (System-Signed)`) compatibility across your Android 14–16 fleet.
 3. Pilot high-risk actions (**Kiosk mode**, **Default launcher**, **App allowlist**, **POS hardening & FRP**, **Factory wipe**, and **Firmware** updates) on 1–2 test devices first.
 4. Use **Rollout Pipelines** with **Maintenance windows** and automatic circuit breakers for major store-wide upgrades.
 5. Verify **Hash verified** status and HTTPS reachability in **Resource Files** before releasing packages.
