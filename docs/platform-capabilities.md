@@ -1,6 +1,6 @@
 # SUNTEK MDM Cloud — Platform Capabilities & Command Matrix
 
-This guide summarizes the operational modules and remote command compatibility documented in the **SUNTEK MDM Cloud User Manual (Customer Edition v4.2)**. For step-by-step screenshots, error glossaries, and troubleshooting procedures, see [`SUNTEK-MDM-Cloud-Customer-User-Manual-EN.pdf`](../pdf/SUNTEK-MDM-Cloud-Customer-User-Manual-EN.pdf).
+This guide summarizes the operational modules and remote command compatibility documented in the **SUNTEK MDM Cloud User Manual (Customer Edition v4.3)**. For step-by-step screenshots, error glossaries, and troubleshooting procedures, see [`SUNTEK-MDM-Cloud-Customer-User-Manual-EN.pdf`](../pdf/SUNTEK-MDM-Cloud-Customer-User-Manual-EN.pdf).
 
 ---
 
@@ -39,7 +39,7 @@ This guide summarizes the operational modules and remote command compatibility d
 | **Network time sync** | System | GMS + AOSP | Enable or disable network clock synchronization. |
 | **Wi-Fi configuration** | System | **GMS DPC (DO) only** | SSID (`<=64` chars), Security (`WPA2-PSK (AES)` / `WPA-PSK` / `OPEN`), optional **Connect immediately** (verifies connectivity within 25s and rolls back automatically on failure). |
 | **App managed config** | Apps | **GMS DPC (DO) only** | Package name + JSON object (`<=64` keys, `<=16 KiB`, depth `<=3`); secret-like keys are masked in audit logs. |
-| **POS hardening & FRP** | Security | **GMS DPC (DO) only** | Tri-state restrictions (Screen capture, USB file transfer, USB mount, ADB debugging, Thread network) + Google FRP bind (`<=10` IDs) or clear. |
+| **POS hardening & FRP** | Security | **GMS DPC (DO) only** | Tri-state restrictions (Screen capture, USB file transfer, USB mount, ADB debugging, Thread network, Unknown sources local install), timed auto re-lock (`30m` / `2h` / `24h` / `Permanent` when allowing ADB or unknown sources), policy block support notice (`<=200` single-line chars or clear to system default; unknown sources, timed auto re-lock, and support notice options require client `v6.2.0+`), and Google FRP bind (`<=10` IDs) or clear. |
 | **Lost mode** | Security | **GMS DPC (DO) only** | Fullscreen lock hiding status bar and blocking local Kiosk PIN exit until unlocked remotely; requires typing SN or `LOST` to enable. |
 | **Capture logs** | Diagnostics | GMS + AOSP | Log level, categories, local retention (`10–50 MB` / `1–5` files), and auto-upload switch. |
 

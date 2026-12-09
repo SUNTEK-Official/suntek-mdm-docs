@@ -1,6 +1,6 @@
 # SUNTEK MDM Cloud — Device Enrollment, RBAC & Compliance Guide
 
-This guide summarizes terminal enrollment workflows, customer account governance, and privacy controls from the **SUNTEK MDM Cloud User Manual (Customer Edition v4.2)**. Refer to [`SUNTEK-MDM-Cloud-Customer-User-Manual-EN.pdf`](../pdf/SUNTEK-MDM-Cloud-Customer-User-Manual-EN.pdf) for full UI walkthroughs.
+This guide summarizes terminal enrollment workflows, customer account governance, and privacy controls from the **SUNTEK MDM Cloud User Manual (Customer Edition v4.3)**. Refer to [`SUNTEK-MDM-Cloud-Customer-User-Manual-EN.pdf`](../pdf/SUNTEK-MDM-Cloud-Customer-User-Manual-EN.pdf) for full UI walkthroughs.
 
 ---
 
@@ -55,7 +55,7 @@ Customer organizations operate with three permission-backed roles managed under 
 
 1. Verify target **Device group** boundaries before dispatching bulk commands, batch configs, releases, blueprints, or pipelines.
 2. Confirm target **Device type** and **Client mode** (`GMS DPC (DO)` vs. `AOSP (System-Signed)`) compatibility across your Android 14–16 fleet.
-3. Pilot high-risk actions (**Kiosk mode**, **Default launcher**, **App allowlist**, **POS hardening & FRP**, **Factory wipe**, and **Firmware** updates) on 1–2 test devices first.
+3. Pilot high-risk actions (**Kiosk mode**, **Default launcher**, **App allowlist**, **POS hardening & FRP**, **Factory wipe**, and **Firmware** updates) on 1–2 test devices first, and confirm target terminals run client `v6.2.0+` when using unknown-sources local install, timed auto re-lock, or custom policy block notices.
 4. Use **Rollout Pipelines** with **Maintenance windows** and automatic circuit breakers for major store-wide upgrades.
 5. Verify **Hash verified** status and HTTPS reachability in **Resource Files** before releasing packages.
 6. Use **OOBE QR code** or **NFC NDEF** (and disable ADB) for all production store deployments.

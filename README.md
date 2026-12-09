@@ -16,7 +16,7 @@
 
   <p>
     <a href="./LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-172A88?style=for-the-badge" alt="License"></a>
-    <a href="https://github.com/SUNTEK-Official/suntek-mdm-docs/releases/tag/v4.2.0"><img src="https://img.shields.io/badge/Manual-v4.2-2563EB?style=for-the-badge" alt="Manual Version"></a>
+    <a href="https://github.com/SUNTEK-Official/suntek-mdm-docs/releases/tag/v4.3.0"><img src="https://img.shields.io/badge/Manual-v4.3-2563EB?style=for-the-badge" alt="Manual Version"></a>
     <img src="https://img.shields.io/badge/OS-Android%2014--16%20GMS%20EDLA%20%26%20AOSP-0F766E?style=for-the-badge" alt="Supported OS">
     <img src="https://img.shields.io/badge/Console-5%20Languages-F39800?style=for-the-badge" alt="Console Languages">
     <a href="https://www.suntekai.com"><img src="https://img.shields.io/badge/Website-suntekai.com-18339F?style=for-the-badge" alt="Website"></a>
@@ -46,7 +46,7 @@ flowchart LR
 ```
 
 > [!NOTE]
-> Commercial server and device-agent source code for **SUNTEK MDM Cloud** are proprietary enterprise software of **SUNTEK Technology Co., Ltd.** This public repository hosts the official **Customer Edition User Manual (v4.2)**, capability matrices, and enrollment/compliance guides.
+> Commercial server and device-agent source code for **SUNTEK MDM Cloud** are proprietary enterprise software of **SUNTEK Technology Co., Ltd.** This public repository hosts the official **Customer Edition User Manual (v4.3)**, capability matrices, and enrollment/compliance guides.
 
 ---
 
@@ -76,7 +76,7 @@ Built for daily store operations and distributed IT teams, the web management po
 ### 2. Instant Remote Control & Storefront Kiosk Lockdown
 
 - **20 Immediate Control Commands:** Dispatch across **Lifecycle** (Reboot, Shut down, Lock screen, dual-confirmed Factory wipe), **Kiosk** (Kiosk mode with custom 4–12 digit exit PIN, Default launcher, Auto start), **Apps** (Uninstall, Enable, Disable, App managed config JSON), **System** (Send message, Set timezone, Set language, Wi-Fi configuration with 25-second connectivity verification and auto-rollback, NTP server, Network time sync), and **Security & logs** (Lost mode, POS hardening & FRP, Capture logs).
-- **7-Tab Batch Configuration:** Apply persistent policies across up to 500 online devices per batch—covering **Kiosk Mode**, **App Allowlist & Blocklist**, **Display & System Bars** (including **Auto Power** schedules and **Launcher Hide**), **POS Hardening & FRP** (screen capture, USB MTP/PTP, physical media mount, ADB, Android 16+ Thread network, Google FRP binding), **App Managed Config**, **Lost Mode**, and **Log Capture**.
+- **7-Tab Batch Configuration:** Apply persistent policies across up to 500 online devices per batch—covering **Kiosk Mode**, **App Allowlist & Blocklist**, **Display & System Bars** (including **Auto Power** schedules and **Launcher Hide**), **POS Hardening & FRP** (screen capture, USB MTP/PTP, physical media mount, ADB, Android 16+ Thread network, unknown sources local install with timed auto re-lock `30 min` / `2 h` / `24 h` / `Permanent`, custom or cleared policy block support notice, client `v6.2.0+` version gating, and Google FRP binding), **App Managed Config**, **Lost Mode**, and **Log Capture**.
 
 ### 3. Safe OTA Delivery, Blueprints & Staged Rollout Pipelines
 
@@ -132,7 +132,7 @@ Built for daily store operations and distributed IT teams, the web management po
 
 | Resource | Format | Audience | Link |
 | :--- | :---: | :--- | :--- |
-| **SUNTEK MDM Cloud User Manual (Customer Edition v4.2)** | PDF (63 pages) | Customer Admins, Device Operators & Viewers | [`pdf/SUNTEK-MDM-Cloud-Customer-User-Manual-EN.pdf`](./pdf/SUNTEK-MDM-Cloud-Customer-User-Manual-EN.pdf) &middot; [GitHub Release v4.2.0](https://github.com/SUNTEK-Official/suntek-mdm-docs/releases/tag/v4.2.0) |
+| **SUNTEK MDM Cloud User Manual (Customer Edition v4.3)** | PDF (65 pages) | Customer Admins, Device Operators & Viewers | [`pdf/SUNTEK-MDM-Cloud-Customer-User-Manual-EN.pdf`](./pdf/SUNTEK-MDM-Cloud-Customer-User-Manual-EN.pdf) &middot; [GitHub Release v4.3.0](https://github.com/SUNTEK-Official/suntek-mdm-docs/releases/tag/v4.3.0) |
 | **Platform Capabilities & 20-Command Matrix** | Markdown | Fleet Operations & IT Administrators | [`docs/platform-capabilities.md`](./docs/platform-capabilities.md) |
 | **Device Enrollment, RBAC & Compliance Guide** | Markdown | Field Engineers & Security Admins | [`docs/enrollment-and-security.md`](./docs/enrollment-and-security.md) |
 | **Release History** | Markdown | All Users | [`CHANGELOG.md`](./CHANGELOG.md) |
@@ -144,7 +144,7 @@ shasum -a 256 -c SHA256SUMS.txt
 ```
 
 <details>
-<summary><b>Customer Edition User Manual v4.2 — Full Table of Contents (6 Parts, 18 Chapters, 3 Appendices)</b></summary>
+<summary><b>Customer Edition User Manual v4.3 — Full Table of Contents (6 Parts, 18 Chapters, 3 Appendices)</b></summary>
 
 1. **Part 1: Getting Started**
    - Chapter 1: Platform Overview, Console Layout & Core Concepts

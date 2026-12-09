@@ -4,6 +4,14 @@ All notable changes to this repository are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.3.0] - 2026-12-09
+
+### Added
+- Published the updated **SUNTEK MDM Cloud User Manual (Customer Edition v4.3)** (`pdf/SUNTEK-MDM-Cloud-Customer-User-Manual-EN.pdf`, 65 pages) documenting unknown sources local install control, timed auto re-lock (`30m` / `2h` / `24h` / `Permanent`), custom or cleared policy block support notices (`<=200` single-line characters), client `v6.2.0+` compatibility gating, and refreshed Batch Configuration screenshots.
+
+### Changed
+- Updated [`README.md`](./README.md), [`docs/platform-capabilities.md`](./docs/platform-capabilities.md), and [`docs/enrollment-and-security.md`](./docs/enrollment-and-security.md) to align **POS hardening & FRP** policy options, client version prerequisites, and download metadata with v4.3.
+
 ## [4.2.0] - 2026-12-05
 
 ### Added
